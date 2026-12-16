@@ -1,8 +1,8 @@
 {
   "latestVersionCode": 15,
   "latestVersionName": "2.1",
-  "apkUrl": "https://github.com/JesusVertelB/mibiblia-updates/releases/download/v2.1/MiBiblia-v2.1.apk",
+  "apkUrl": "https://github.com/JesusVertelB/mibiblia-updates/releases/download/v2.1/MiBibliav2.1.apk",
   "forceUpdate": true,
   "maintenance": false,
-  "message": "Actualización necesaria para mantener la sincronización y estabilidad de la app."
+  "message": "Actualización obligatoria con mejoras de lectura y estabilidad."
 }
