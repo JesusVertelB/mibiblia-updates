@@ -1,7 +1,7 @@
 {
   "latestVersionCode": 14,
   "latestVersionName": "2.0",
-  "apkUrl": "PEGA_AQUI_EL_ENLACE_DE_TU_APK_V2.0",
+  "apkUrl": "https://github.com/JesusVertelB/mibiblia-updates/releases/download/v2.0/MiBiblia-v2.0.apk",
   "maintenance": false,
   "message": "Nueva actualización con mejoras de lectura, audio y correcciones."
 }
