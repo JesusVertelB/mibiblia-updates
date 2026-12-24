@@ -1,7 +1,7 @@
 {
   "latestVersionCode": 16,
   "latestVersionName": "2.2",
-  "apkUrl": "https://github.com/JesusVertelB/mibiblia-updates/releases/download/V2.2/Mi.BibliaV2.2.apk",
+  "apkUrl": "https://github.com/JesusVertelB/mibiblia-updates/releases/download/V2.2/app-release.apk",
   "forceUpdate": true,
   "maintenance": false,
   "message": "Nuevo recordatorio diario de lectura y botón de sugerencias por WhatsApp en Ajustes."
